@@ -2,10 +2,7 @@
 <h3 align="center">I’m interested in technology, especially programming and software development.</h3>
 
 
-
-- 🔭 I’m currently working as a **Front-end Developer at TAK EduTECH Company**
-
-- 🌱 I’m currently learning **React.js - TypeScript - JavaScript**
+- 🌱 **React.js - TypeScript - JavaScript**
 
 - 👨‍💻 All of my projects are available at [https://github.com/ilkerylmaz?tab=repositories](https://github.com/ilkerylmaz?tab=repositories)
 
